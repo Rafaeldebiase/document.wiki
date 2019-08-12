@@ -11,7 +11,7 @@ Cadastro
 * processo 
 * categoria (RN1, RN2, RN3, RN4, RN5) 
 * arquivo
-logging -> O usuário deve receber feedback quando o cadastro ocorrer com Sucesso ou Erro
+* logging -> O usuário deve receber feedback quando o cadastro ocorrer com Sucesso ou Erro
 
 Consulta
 * código 
